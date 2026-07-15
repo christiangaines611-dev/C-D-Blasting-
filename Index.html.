@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C&D Blasting</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#000;
+    color:white;
+}
+
+header{
+    background:#0b0b0b;
+    padding:20px;
+    text-align:center;
+    border-bottom:4px solid #00c853;
+}
+
+h1{
+    color:#00ff66;
+    margin:0;
+}
+
+.hero{
+    padding:40px 20px;
+    text-align:center;
+}
+
+.button{
+    display:inline-block;
+    background:#00c853;
+    color:white;
+    padding:15px 25px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+section{
+    padding:30px 20px;
+}
+
+.price{
+    background:#111;
+    border-left:5px solid #00c853;
+    padding:15px;
+    margin:15px 0;
+    border-radius:8px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:2px solid #00c853;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>C&D Blasting</h1>
+<p>High Pressure Cleaning • Trash Bins • Car Exteriors</p>
+</header>
+
+<div class="hero">
+<h2>Professional Cleaning Services</h2>
+<p>Serving Cleveland and surrounding areas.</p>
+
+<a class="button" href="#">Book Now</a>
+</div>
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="price">
+<h3>Trash Bin Basic Clean</h3>
+<p>$15</p>
+</div>
+
+<div class="price">
+<h3>Trash Bin Deep Clean</h3>
+<p>$25</p>
+</div>
+
+<div class="price">
+<h3>Car Exterior Wash</h3>
+<p>$25</p>
+</div>
+
+<div class="price">
+<h3>Deluxe Package</h3>
+<p>$75</p>
+</div>
+
+</section>
+
+<section>
+
+<h2>Gallery</h2>
+
+<p>Before & After photos coming soon.</p>
+
+</section>
+
+<footer>
+
+<p>Book Today!</p>
+
+<p>Cleveland & Surrounding Areas</p>
+
+</footer>
+
+</body>
+</html>
